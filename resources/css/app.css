@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+@layer utilities {
+    * {
+        font-family: 'Times New Roman', Times, serif !important;
+    }
+
+    .My-bg {
+        background: linear-gradient(135deg, rgba(247, 239, 225, 0.95), rgba(193, 154, 107, 0.8)) !important;
+    }
+
+    .My-bg1 {
+        background: linear-gradient(135deg, rgba(193, 154, 107, 0.8), rgba(247, 239, 225, 0.95)) !important;
+    }
+
+    .creem {
+        background-color: #fffdd0 !important;
+    }
+
+    .head {
+        background-color: rgba(247, 239, 225, 0.95) !important;
+        /* background-color: #d6c6a8 !important;*/
+    }
+
+    .btn-bg {
+        background-color: #7d5341;
+        border: 1px solid rgba(247, 239, 225, 0.95);
+    }
+
+    .btn-bg:hover {
+        background: linear-gradient(135deg, rgba(247, 239, 225, 0.95), rgba(193, 154, 107, 0.8)) !important;
+        border: 1px solid rgba(83, 49, 8, 0.8);
+    }
+
+    .My-text {
+        color: rgba(83, 49, 8, 0.8);
+    }
+
+    .My-text1 {
+        color: #fffdd0 !important;
+    }
+
+    .My-border {
+        border: 1px solid rgba(235, 209, 176, 0.8);
+    }
+
+    .bg-main {
+        background-color: #f5f0e2;
+    }
+
+    input:focus,
+    button:focus,
+    textarea:focus,
+    select:focus,
+    a:focus {
+        outline: none !important;
+        box-shadow: none !important;
+    }
+
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+        border-color: #7d5341 !important;
+        box-shadow: 0 0 0 0.5px #7d5341 !important;
+    }
+
+
+
+    input[type="checkbox"]:checked {
+        background-color: #7d5341 !important;
+        border-color: #f5f0e2 !important;
+        color: #f5f0e2 !important;
+    }
+
+    input[type="checkbox"]:focus {
+        background-color: #7d5341 !important;
+        border-color: #f5f0e2 !important;
+        color: #f5f0e2 !important;
+    }
+         input[type="checkbox"]:hover {
+             background-color: #7d5341 !important;
+             border-color: #f5f0e2 !important;
+             color: #f5f0e2 !important;
+             cursor: pointer;
+         }
+}
